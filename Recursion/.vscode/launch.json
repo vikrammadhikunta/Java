@@ -1,0 +1,112 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ArraySort",
+            "request": "launch",
+            "mainClass": "ArraySort",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "BinaryStrings",
+            "request": "launch",
+            "mainClass": "BinaryStrings",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "DecreasingOrder",
+            "request": "launch",
+            "mainClass": "DecreasingOrder",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "DuplicateString",
+            "request": "launch",
+            "mainClass": "DuplicateString",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "DuplicateString2",
+            "request": "launch",
+            "mainClass": "DuplicateString2",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "Factorial",
+            "request": "launch",
+            "mainClass": "Factorial",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "FastExpo",
+            "request": "launch",
+            "mainClass": "FastExpo",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "FibonacciNum",
+            "request": "launch",
+            "mainClass": "FibonacciNum",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "FirstOccurance",
+            "request": "launch",
+            "mainClass": "FirstOccurance",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "FriendPair",
+            "request": "launch",
+            "mainClass": "FriendPair",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "IncreasingOrder",
+            "request": "launch",
+            "mainClass": "IncreasingOrder",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "LastOccurance",
+            "request": "launch",
+            "mainClass": "LastOccurance",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "SumNumbers",
+            "request": "launch",
+            "mainClass": "SumNumbers",
+            "projectName": "Recursion_185ac3f0"
+        },
+        {
+            "type": "java",
+            "name": "TilingProblem",
+            "request": "launch",
+            "mainClass": "TilingProblem",
+            "projectName": "Recursion_185ac3f0"
+        }
+    ]
+}
